@@ -3,15 +3,16 @@ import { useTabsContext } from '../../contexts/TabsContext';
 
 export const TabsPanel = ({ children, value }: TabsPanelProps) => {
   const { selectedValue } = useTabsContext();
-  if (selectedValue !== value) return null;
+  const isActive = selectedValue === value;
 
   return (
     <div
-      data-state="active"
       role="tabpanel"
       id={`panel-${value}`}
+      data-state={isActive ? 'active' : 'none'}
       aria-labelledby={`tab-${value}`}
       tabIndex={0}
+      style={{ display: isActive ? 'block' : 'none' }}
     >
       {children}
     </div>
