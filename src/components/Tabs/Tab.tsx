@@ -11,6 +11,7 @@ export const Tab = ({ value, children }: TabProps) => {
       role="tab"
       aria-selected={isSelected}
       aria-controls={`panel-${value}`}
+      id={`tab-${value}`}
       tabIndex={isSelected ? 0 : -1}
       onClick={() => setSelectedValue(value)}
     >

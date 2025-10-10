@@ -86,4 +86,25 @@ describe('Tabs component', () => {
       expect(panel).toHaveAttribute('tabIndex', '0');
     });
   });
+
+  it('moves to next tab onKeyDown', () => {
+    render(
+      <Tabs defaultValue="tab1" labelId="tabs-label">
+        <TabsList>
+          <Tab value="tab1">Tab 1</Tab>
+          <Tab value="tab2">Tab 2</Tab>
+        </TabsList>
+
+        <TabsPanel value="tab1">Content 1</TabsPanel>
+        <TabsPanel value="tab2">Content 2</TabsPanel>
+      </Tabs>,
+    );
+    const tablist = screen.getByRole('tablist');
+    const nextTab = screen.getByText('Tab 2');
+    const nextPanel = screen.getByText('Content 2');
+
+    fireEvent.keyDown(tablist, { key: 'ArrowRight' });
+    expect(nextTab).toHaveFocus();
+    expect(nextPanel).toBeVisible();
+  });
 });

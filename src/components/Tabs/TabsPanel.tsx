@@ -12,6 +12,7 @@ export const TabsPanel = ({ children, value }: TabsPanelProps) => {
       data-state={isActive ? 'active' : 'none'}
       aria-labelledby={`tab-${value}`}
       tabIndex={0}
+      aria-hidden={!isActive}
       style={{ display: isActive ? 'block' : 'none' }}
     >
       {children}

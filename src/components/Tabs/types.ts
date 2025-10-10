@@ -23,4 +23,9 @@ export type TabsPanelProps = {
 export type TabsContextType = {
   selectedValue: string;
   setSelectedValue: (value: string) => void;
+  labelId: string;
+};
+
+export type TabChildProps = {
+  value: string;
 };
