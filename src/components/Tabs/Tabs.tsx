@@ -4,10 +4,10 @@ import { TabsContext } from '../../contexts/TabsContext';
 import './Tabs.css';
 
 export const Tabs = ({
-  defaultValue,
+  defaultValue = '',
   children,
   labelId,
-  variant,
+  variant = 'pill',
 }: TabsProps) => {
   const [selectedValue, setSelectedValue] = useState(defaultValue || '');
 

@@ -4,7 +4,7 @@ export type TabsProps = {
   children: ReactNode;
   defaultValue?: string;
   labelId: string;
-  variant: 'pill' | 'underline';
+  variant?: 'pill' | 'underline';
 };
 
 export type TabsListProps = {

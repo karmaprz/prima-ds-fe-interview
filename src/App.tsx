@@ -7,7 +7,7 @@ import { Badge } from './components/Badge/Badge';
 export const App = () => {
   return (
     <main>
-      <h1 id="tabs-label">Design System Tabs and Badge</h1>
+      <h1 id="tabs-label">Tabs and Badge components</h1>
 
       <Tabs defaultValue="link" labelId="tabs-label" variant="pill">
         <TabsList>

@@ -5,6 +5,9 @@ import './Tabs.css';
 export const Tab = ({ value, children }: TabProps) => {
   const { selectedValue, setSelectedValue, variant } = useTabsContext();
   const isSelected = selectedValue === value;
+  if (!value) {
+    throw new Error('Tab is missig `value` prop');
+  }
 
   return (
     <button
