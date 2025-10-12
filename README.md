@@ -4,6 +4,12 @@ This project is a **technical test assignment** focused on building an accessibl
 
 The goal is to demonstrate **clean architecture**, **component composition**, **accessibility best practices**, and **keyboard navigation support**, all while maintaining a developer-friendly environment.
 
+## Live link
+
+https://prima-design-system-test.netlify.app/
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/99d06d78-0610-41a7-8c1d-d3d254c1dabe/deploy-status)](https://app.netlify.com/projects/prima-design-system-test/deploys)
+
 ## Features
 
 - `<Tabs/>` Composable architecture with:
