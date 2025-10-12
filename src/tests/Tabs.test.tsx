@@ -1,8 +1,8 @@
 import { render, screen, fireEvent } from '@testing-library/react';
-import { Tabs } from './Tabs';
-import { TabsList } from './TabsList';
-import { Tab } from './Tab';
-import { TabsPanel } from './TabsPanel';
+import { Tabs } from '../components/Tabs/Tabs';
+import { TabsList } from '../components/Tabs/TabsList';
+import { Tab } from '../components/Tabs/Tab';
+import { TabsPanel } from '../components/Tabs/TabsPanel';
 
 describe('Tabs component', () => {
   it('renders all tabs and panels', () => {
