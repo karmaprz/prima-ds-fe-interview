@@ -1,0 +1,31 @@
+.badge {
+  padding: var(--spacing-3XS) var(--spacing-2XS);
+  border-radius: var(--spacing-XS);
+  font-size: var(--font-size-S);
+  max-width: 140px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  flex-shrink: 0;
+  color: var(--color-on-neutral);
+}
+
+/* 📱 Mobile breakpoint */
+@media (max-width: 768px) {
+  .badge {
+    padding: var(--spacing-4XS) var(--spacing-3XS);
+  }
+}
+
+/* Variants */
+.badge--neutral {
+  background-color: var(--color-surface-high);
+}
+
+.badge--positive {
+  background-color: var(--color-surface-positive);
+}
+
+.badge--negative {
+  background-color: var(--color-surface-negative);
+}

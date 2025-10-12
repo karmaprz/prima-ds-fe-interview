@@ -66,6 +66,9 @@
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
+  gap: var(--spacing-2XS);
+  display: inline-flex;
+  align-items: center;
 }
 
 .tabs__tab--pill {
