@@ -8,7 +8,7 @@ export const App = () => {
     <main>
       <h1 id="tabs-label">Design System Tabs</h1>
 
-      <Tabs defaultValue="tab1" labelId="tabs-label">
+      <Tabs defaultValue="tab1" labelId="tabs-label" variant="pill">
         <TabsList>
           <Tab value="tab1">Tab 1</Tab>
           <Tab value="tab2">Tab 2</Tab>

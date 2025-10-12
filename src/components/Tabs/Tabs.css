@@ -1,0 +1,179 @@
+/* =========================
+   BLOCK: tabs
+========================= */
+
+/* Layout wrapper */
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-M);
+  max-width: 100%;
+  overflow: visible;
+}
+
+/* Tabs list container */
+
+.tabs__list {
+  display: flex;
+  overflow: visible;
+  white-space: nowrap;
+  max-width: 100%;
+  width: 100%;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tabs__list::-webkit-scrollbar {
+  height: 6px;
+}
+
+.tabs__list::-webkit-scrollbar-thumb {
+  background: var(--color-outline-hover);
+  border-radius: 100px;
+}
+
+.tabs__list--pill {
+  gap: var(--spacing-XS);
+}
+
+.tabs__list--underline {
+  gap: var(--spacing-XL);
+}
+
+/* 📱 Mobile breakpoint */
+@media (max-width: 768px) {
+  .tabs__list--pill {
+    gap: var(--spacing-2XS);
+  }
+
+  .tabs__list--underline {
+    gap: var(--spacing-L);
+  }
+}
+
+/* =========================
+     ELEMENT: tab
+  ========================= */
+
+.tabs__tab {
+  flex-shrink: 0;
+  font-size: var(--font-size-M);
+  font-weight: var(--font-weight-bold);
+  height: 50px;
+  background-color: transparent;
+  cursor: pointer;
+  max-width: 180px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.tabs__tab--pill {
+  padding: var(--spacing-0) var(--spacing-S);
+  border-radius: 100px;
+}
+
+.tabs__tab--underline {
+  padding: var(--spacing-0) var(--spacing-0) 3px;
+  border: none;
+  position: relative;
+}
+
+.tabs__tab--underline::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 3px;
+  border-radius: 100px;
+}
+
+/* 📱 Mobile breakpoint */
+@media (max-width: 768px) {
+  .tabs__tab {
+    height: 42px;
+  }
+  .tabs__tab--pill {
+    padding: var(--spacing-0) var(--spacing-XS);
+  }
+}
+
+/* =========================
+     MODIFIERS (STATE/VARIANT)
+  ========================= */
+
+/* Default (unselected) variants */
+.tabs__tab--pill-default {
+  border: var(--color-outline) 1px solid;
+}
+
+.tabs__tab--underline-default {
+  border-bottom: none;
+}
+
+/* Selected variants */
+.tabs__tab--pill-selected {
+  background-color: var(--color-inverse);
+  color: var(--color-on-inverse);
+  border: none;
+}
+
+.tabs__tab--underline-selected:after {
+  background-color: var(--color-inverse);
+}
+
+/* =========================
+     INTERACTION STATES
+  ========================= */
+
+/* Hover */
+.tabs__tab--pill-default:hover {
+  background-color: var(--color-surface-hover);
+  border: var(--color-outline-hover) 1px solid;
+}
+
+.tabs__tab--pill-selected:hover {
+  background-color: var(--color-inverse-hover);
+}
+
+.tabs__tab--underline-default:hover::after {
+  background-color: var(--color-outline-hover);
+}
+
+/* Active */
+.tabs__tab--pill-default:active {
+  background-color: var(--color-surface-active);
+}
+
+.tabs__tab--pill-selected:active {
+  background-color: var(--color-inverse-active);
+}
+
+.tabs__tab--underline-default:active::after {
+  background-color: var(--color-outline-hover);
+}
+
+/* Focus */
+.tabs__tab--pill:focus-visible {
+  outline-offset: 2px;
+}
+
+.tabs__tab--pill-default:focus-visible {
+  outline: 2px solid #000000;
+}
+
+.tabs__tab--pill-selected:focus-visible {
+  outline: 2px solid var(--color-inverse);
+}
+
+.tabs__tab--underline:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid var(--color-inverse);
+  border-radius: var(--spacing-4XS);
+}
+
+.tabs__tab--underline-default:focus-visible::after {
+  background-color: var(--color-outline-hover);
+}

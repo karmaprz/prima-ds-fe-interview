@@ -4,6 +4,7 @@ export type TabsProps = {
   children: ReactNode;
   defaultValue?: string;
   labelId: string;
+  variant: 'pill' | 'underline';
 };
 
 export type TabsListProps = {
@@ -24,6 +25,7 @@ export type TabsContextType = {
   selectedValue: string;
   setSelectedValue: (value: string) => void;
   labelId: string;
+  variant?: 'pill' | 'underline';
 };
 
 export type TabChildProps = {

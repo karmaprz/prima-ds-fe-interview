@@ -1,0 +1,34 @@
+:root {
+  /* 🎨 Colors */
+  --color-inverse: #1b2134;
+  --color-on-neutral: #1b2134;
+  --color-on-inverse: #ffffff;
+  --color-outline: #d3d3dc;
+  --color-outline-hover: #c4c5cf;
+  --color-inverse-hover: #343a4e;
+  --color-surface-hover: #f6f6fa;
+  --color-surface-active: #f1f1f7;
+  --color-inverse-active: #585d71;
+
+  /* ✍️ Typography */
+  --font-family-base: 'Inter', sans-serif;
+
+  /* 🔠 Font sizes */
+  --font-size-S: 12px;
+  --font-size-M: 14px;
+
+  /* 🏋️ Font weight */
+  --font-weight-bold: 700;
+
+  /* 📏 Spacing scale */
+  --spacing-0: 0px;
+  --spacing-4XS: 2px;
+  --spacing-3XS: 4px;
+  --spacing-2XS: 8px;
+  --spacing-XS: 12px;
+  --spacing-S: 16px;
+  --spacing-M: 20px;
+  --spacing-L: 24px;
+  --spacing-XL: 32px;
+  --spacing-2XL: 48px;
+}
